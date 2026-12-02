@@ -1,8 +1,8 @@
 # Cutest Kitten Picture Showdown
 
-![make.fun](https://img.shields.io/badge/make.fun-bounty-orange)
-![Prize](https://img.shields.io/badge/prize-%242%20winner--takes--all-blue)
-![Stdlib](https://img.shields.io/badge/python-3.13%20stdlib%20only-yellow)
+[![make.fun · u-rainaaprilia-cutest-kitten-picture-showdown-f4a97115](https://make.fun/badge/u-rainaaprilia-cutest-kitten-picture-showdown-f4a97115.svg)](https://make.fun/bounty/u-rainaaprilia-cutest-kitten-picture-showdown-f4a97115?utm_source=github&utm_medium=readme&utm_campaign=u-rainaaprilia-cutest-kitten-picture-showdown-f4a97115)
+[![rank](https://make.fun/badge/u-rainaaprilia-cutest-kitten-picture-showdown-f4a97115/Kikuk00/makefun-u-rainaaprilia-cutest-kitten-picture-showdown-f4a97115/rank.svg)](https://make.fun/bounty/u-rainaaprilia-cutest-kitten-picture-showdown-f4a97115/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-rainaaprilia-cutest-kitten-picture-showdown-f4a97115)
+[![reward](https://make.fun/badge/u-rainaaprilia-cutest-kitten-picture-showdown-f4a97115/Kikuk00/makefun-u-rainaaprilia-cutest-kitten-picture-showdown-f4a97115/reward.svg)](https://make.fun/bounty/u-rainaaprilia-cutest-kitten-picture-showdown-f4a97115?utm_source=github&utm_medium=readme&utm_campaign=u-rainaaprilia-cutest-kitten-picture-showdown-f4a97115)
 
 An entry for [make.fun's **Cutest Kitten Picture Showdown**](https://make.fun/c/u-rainaaprilia-cutest-kitten-picture-showdown-f4a97115)
 (slug `u-rainaaprilia-cutest-kitten-picture-showdown-f4a97115`, $2 prize,
